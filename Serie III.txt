@@ -1,0 +1,13 @@
+1) tiene errores de sintaxis, porque en c# no deja complilar porque en la linea 11 en la de console.writewline no tiene punto y coma
+el constructor no inicializa las variables dadas, porque al intentar hacer un llamado pues al no encontrarlas hace que se detenga todo 
+el m1 causa un error porque básicamente ignora al pubic string tipo lo que causa error
+2) 
+cambiar a private
+arreglar para que el constructor para que el campo de tipo se cree y utilice de manera correcta para evitar errores
+3)
+se guarda en otro lado
+se puede usar el objeto mascota como un dato y pasarlo a otra variable y asi se pasa la direccion y no se duplica el código
+lo cual permite una herencia 
+4)
+Lo usaría para heredar la clase object aunque podríamos con un override para que regrese todo los datos limpios reemplazando el uso de metodows como mostrar()
+
